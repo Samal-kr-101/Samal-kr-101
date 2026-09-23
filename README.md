@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Engineer;Backend+Developer+%7C+Node.js+%7C+Java;Building+Scalable+%26+Production-Ready+Apps" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Backend+Developer+%7C+Node.js+%7C+Java;Building+Scalable+%26+Production-Ready+Apps" />
 </p>
 
 ---
