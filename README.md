@@ -978,122 +978,86 @@ Chhattisgarh, India</p>
 <!--                        08 LET'S CONNECT                      -->
 <!-- ══════════════════════════════════════════════════════════════ -->
 
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!--                       08 LET'S CONNECT                       -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+
 <a id="contact"></a>
 
-## 08 &nbsp; / &nbsp; Let's Connect
+<h2>08 &nbsp; / &nbsp; Let's Connect</h2>
 
 <div align="center">
 
-<h2>Let's build something worth using.</h2>
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=3200&pause=1500&color=22D3EE&center=true&vCenter=true&width=700&height=60&lines=Have+an+interesting+opportunity%3F;Let%27s+build+something+meaningful.;Let%27s+connect+and+talk+tech%21" alt="Let's Connect"/>
 
 <p>
-I'm looking for a full-time engineering opportunity where I can
-contribute to meaningful products, take ownership of features
-and grow alongside experienced engineers.
+I'm open to full-time opportunities in <b>Software Engineering</b>,
+<b>Full-Stack Development</b> and <b>Backend Engineering</b>.
+</p>
+
+<p>
+Whether you're hiring, building an interesting product
+or looking to collaborate, I'd love to hear from you.
 </p>
 
 <br/>
 
-<img src="https://img.shields.io/badge/AVAILABLE_FOR-FULL_TIME_OPPORTUNITIES-10B981?style=for-the-badge&labelColor=0F172A" alt="Available for Full-Time Opportunities"/>
-
-<br/><br/>
-
-<table>
-<tr>
-
-<td width="33%" align="center">
-
-<h3>💻</h3>
-
-<b>Software Engineer</b>
-
-</td>
-
-<td width="33%" align="center">
-
-<h3>⚡</h3>
-
-<b>Full-Stack Developer</b>
-
-</td>
-
-<td width="33%" align="center">
-
-<h3>⚙️</h3>
-
-<b>Backend Developer</b>
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
-<b>Interested in working on</b>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SaaS-0F172A?style=flat-square" alt="SaaS"/>
-<img src="https://img.shields.io/badge/FinTech-0F172A?style=flat-square" alt="FinTech"/>
-<img src="https://img.shields.io/badge/AI_Products-0F172A?style=flat-square" alt="AI Products"/>
-<img src="https://img.shields.io/badge/Developer_Tools-0F172A?style=flat-square" alt="Developer Tools"/>
-<img src="https://img.shields.io/badge/Web_Platforms-0F172A?style=flat-square" alt="Web Platforms"/>
-
-<br/><br/>
-
-📍 Raipur, India &nbsp; • &nbsp; 🌍 Open to Relocation &nbsp; • &nbsp; 💻 Remote & Hybrid
+<img src="https://img.shields.io/badge/●_Available_for_Opportunities-059669?style=flat-square" alt="Available for Opportunities"/>
 
 <br/><br/>
 
 <a href="mailto:samalkr7739@gmail.com">
-  <img src="https://img.shields.io/badge/Discuss_Opportunities-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Discuss Opportunities"/>
+  <img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Me"/>
 </a>
+&nbsp;
 <a href="https://www.linkedin.com/in/samal-kumar-dev/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
 </a>
+&nbsp;
 <a href="https://my-portfolio-website-chi-jet.vercel.app/">
-  <img src="https://img.shields.io/badge/Visit_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Visit Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio"/>
 </a>
 
 <br/><br/>
 
-<a href="mailto:samalkr7739@gmail.com">
-  <b>samalkr7739@gmail.com</b>
-</a>
+<sub>📍 Raipur, India &nbsp; • &nbsp; Open to Relocation &nbsp; • &nbsp; Remote Friendly</sub>
+
+<br/><br/>
 
 </div>
 
-<br/>
-
----
-
 <!-- ══════════════════════════════════════════════════════════════ -->
-<!--                     FOOTER & BACK TO TOP                     -->
+<!--                          FOOTER                              -->
 <!-- ══════════════════════════════════════════════════════════════ -->
+
+<hr/>
 
 <div align="center">
 
 <br/>
 
-<h3>Thanks for visiting my GitHub profile!</h3>
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=65&text=Thanks%20for%20visiting!&fontSize=26&fontColor=22D3EE&animation=fadeIn" width="100%" alt="Thanks for visiting!"/>
 
 <p>
-<i>Always curious. Always learning. Always building.</i>
+<code>Learn.</code>
+&nbsp;
+<code>Build.</code>
+&nbsp;
+<code>Improve.</code>
+&nbsp;
+<code>Repeat.</code>
 </p>
 
 <br/>
 
 <a href="#top">
-  <img src="https://img.shields.io/badge/%E2%86%91%20%20BACK%20TO%20TOP-0891B2?style=for-the-badge&labelColor=0F172A" alt="Back to Top"/>
+  <img src="https://img.shields.io/badge/%E2%86%91%20%20BACK%20TO%20TOP-0891B2?style=for-the-badge" alt="Back to Top"/>
 </a>
 
 <br/><br/>
 
-<a href="#top"><b>↑ &nbsp; Return to the beginning &nbsp; ↑</b></a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F172A,65:0E7490,100:22D3EE&height=120&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F172A,65:0E7490,100:22D3EE&height=120&section=footer&text=Samal%20Kumar%20Choudhary&fontSize=15&fontColor=FFFFFF&fontAlignY=80&animation=fadeIn" alt="Samal Kumar Choudhary"/>
 
 </div>
